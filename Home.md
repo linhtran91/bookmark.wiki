@@ -7,11 +7,11 @@ Welcome to the bookmark wiki!
 - https://github.com/mongodb/mongo-go-driver
 
 <h2>Tools:</h2>
-- https://github.com/marketplace
-- CI & CD:
-- Code Quality:
-- Monitor:
-- Metrics:
-- Storage:
+* https://github.com/marketplace
+* CI & CD:
+* Code Quality:
+* Monitor:
+* Metrics:
+* Storage:
 
 
