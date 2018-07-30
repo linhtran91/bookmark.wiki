@@ -14,7 +14,6 @@ Welcome to the bookmark wiki!
 * CI & CD:
 * Code Quality:
 * Monitor:
-* Metrics:
 * Storage:
 
 
