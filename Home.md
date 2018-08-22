@@ -11,6 +11,7 @@ Welcome to the bookmark wiki!
 <h2>Tools:</h2>
 
 * https://github.com/marketplace
+* Dependency: https://github.com/golang/dep
 * CI & CD:
 * Code Quality:
 * Monitor:
@@ -18,4 +19,3 @@ Welcome to the bookmark wiki!
 * Logger: https://github.com/uber-go/zap
 * http: https://github.com/go-chi/chi
 https://github.com/gorilla/mux
-
